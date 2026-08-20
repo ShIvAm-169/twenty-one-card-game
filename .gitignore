@@ -1,0 +1,17 @@
+# Python & Pygame Bytecode
+__pycache__/
+*.py[cod]
+
+# Pytest & IDE
+.pytest_cache/
+.vscode/
+.idea/
+
+# Virtual Environments
+.venv/
+venv/
+
+# OS & Local settings
+.DS_Store
+Thumbs.db
+twenty_one_card_game/data/settings.json
